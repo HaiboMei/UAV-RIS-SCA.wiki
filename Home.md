@@ -1,0 +1,2 @@
+Welcome to the UAV-RIS-SCA wiki!
+This code is for the simulation of paper: "Joint Trajectory-Task-Cache Optimization with Phase-Shift Design of RIS-Assisted UAV for MEC", which published in IEEE wireless communication letter, 2021. 
